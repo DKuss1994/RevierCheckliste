@@ -2,7 +2,28 @@
 
 ## Run locally
 
-👉 
+**Requirements:** 
+
+To get the project started easily, Docker is required.
+[Docker installation](https://docs.docker.com/get-docker/)
+
+
+```bash
+git clone https://github.com/DKuss1994/RevierCheckliste.git
+cd RevierCheckliste
+docker compose up --build 
+```
+
+Then open http://localhost:8080/ in your browser.
+
+To stop the application: `Ctrl + C`
+
+or in a second terminal
+
+```bash
+cd RevierCheckliste
+docker compose down
+```
 
 ---
 
