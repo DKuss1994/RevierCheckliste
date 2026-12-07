@@ -28,6 +28,11 @@ services:
         condition: service_healthy
     environment:
       SPRING_PROFILES_ACTIVE: prod
+      PGHOST: postgres
+      PGPORT: 5432
+      PGDATABASE: securitydispatch
+      PGUSER: admin
+      PGPASSWORD: admin123
 
 volumes:
   postgres_data:
