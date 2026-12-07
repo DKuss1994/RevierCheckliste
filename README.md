@@ -2,8 +2,10 @@
 
 ## Run locally
 
-**Requirements:** 
+There are two ways to run the application:
+### Option 1: With Docker (PostgreSQL)
 
+**Requirements:**
 To get the project started easily, Docker is required.
 [Docker installation](https://docs.docker.com/get-docker/)
 
@@ -24,7 +26,24 @@ or in a second terminal
 cd RevierCheckliste
 docker compose down
 ```
+### Option 2: Without Docker (H2 in-memory database)
 
+**Requirements:** 
+To run the project you need [JDK 21](https://adoptium.net/temurin/releases/?version=21).
+
+```bash
+git clone https://github.com/DKuss1994/RevierCheckliste.git
+cd RevierCheckliste
+./mvnw spring-boot:run
+```
+Then open http://localhost:8080/ in your browser.
+
+To stop the application: `Ctrl + C`
+
+> **Note:** 
+> The database is kept only in local RAM; once the session ends, the data is lost.
+> 
+> On Windows, use `.\mvnw.cmd spring-boot:run` instead of `./mvnw spring-boot:run`.
 ---
 
 ## Overview
