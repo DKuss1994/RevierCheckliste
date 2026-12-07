@@ -1,11 +1,8 @@
 # SecurityDispatch — Patrol Checklist System
 
-## Live Demo
+## Run locally
 
-The application is deployed on Railway and can be accessed here:  
-👉 [reviercheckliste-production.up.railway.app](reviercheckliste-production.up.railway.app)
-
-*Note: The first request may take a few seconds because the service spins up from idle.*
+👉 
 
 ---
 
@@ -64,7 +61,6 @@ The goal is to standardize patrol workflows and reduce operational errors.
 - Bootstrap 5 (styling)
 - OpenPDF (PDF generation)
 - Docker / Docker Compose
-- Railway (deployment)
 - JUnit 5, AssertJ, Mockito
 - Maven
 
@@ -197,8 +193,6 @@ Version 1 (completed):
 
     ✅ Docker containerization
 
-    ✅ Deployment on Railway with PostgreSQL
-
     ✅ Comprehensive test suite (~200 tests)
 
 Planned for future versions:
@@ -225,4 +219,3 @@ Focus areas:
 
 GitHub: https://github.com/DKuss1994
 
-Live Demo: https://reviercheckliste-production.up.railway.app
